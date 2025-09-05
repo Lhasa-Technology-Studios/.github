@@ -1,8 +1,13 @@
 # Hi 👋
-# Welcome to Lhasa Technology Studios 🚀
+# Welcome to Lhasa Technology Studios!
 
-🔗 Featured projects:  
-- [Lhasa Trader](https://lhasa.io)
+
+🔗 Featured Projects:  
+- [Lhasa Trader](https://trader.lhasa.io)
+
+
+🚀 Launched Products:
+- [Lhasa Chapters](https://chapters.lhasa.io)
 
   
 Learn More:
